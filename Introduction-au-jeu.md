@@ -5,3 +5,5 @@ Plus le vaisseau aura détruit d'obstacles plus son attaque va être fort ainsi 
 Le jeu se finira dès que l'obstacle final arrivera(le boss).
 A la lancé du jeu il y aura une interface pour le lancer soit en solo soit en duo(en ligne).
 A la fin du jeu il y aura une interface pour recommencer une partie ainsi que les points accumulés durant le jeu.
+
+On réalisera ce projet par groupe de 3 personnes avec lequel on se partagera les tâches qu'on doit réaliser pendant toute la durée du projet.
