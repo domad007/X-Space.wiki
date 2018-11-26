@@ -1,1 +1,1 @@
-Welcome to the Space-Invaders wiki!
+Welcome to the X-Space wiki!
